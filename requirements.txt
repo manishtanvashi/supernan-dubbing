@@ -1,0 +1,21 @@
+# Supernan Dubbing Pipeline
+
+# Audio/Video
+numpy>=1.21.0
+scipy>=1.7.0
+soundfile>=0.11.0
+librosa>=0.10.0
+
+# Transcription (Whisper)
+openai-whisper>=20231117
+
+# Translation
+deep-translator>=1.11.0
+
+# Voice cloning (Coqui XTTS)
+TTS>=0.22.0
+torch>=2.0.0
+torchaudio>=2.0.0
+
+# Optional: alternative translator
+# googletrans==4.0.0-rc1
